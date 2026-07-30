@@ -26,6 +26,7 @@ pip install biopython pandas matplotlib seaborn
 
 4. Run the script:
 python gene_screener.py
+
 📂 File Structure
 gene_screener.py
 Main analysis script
